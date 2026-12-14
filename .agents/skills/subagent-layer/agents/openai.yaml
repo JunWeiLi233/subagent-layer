@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subagent Layer"
+  short_description: "Coordinate work with a user-named subagent"
+  default_prompt: "Use $subagent-layer to coordinate my task and delegate its subtasks."

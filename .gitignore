@@ -1,0 +1,4 @@
+.audit/
+.omx/
+subagent-layer.zip
+.claude/settings.local.json
