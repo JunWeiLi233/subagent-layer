@@ -4,9 +4,32 @@ Choose a subagent for each task. The main agent plans the work, delegates the su
 
 **Every invocation starts with setup.** If you include a name in your request, the skill asks you to confirm or change it. It never carries a choice into the next run automatically.
 
+## Install for Codex and Claude Code
+
+With Node.js and npm installed, run this once to make the skill available in both apps across your projects.
+
+```sh
+npx -y skills@1.11.0 add JunWeiLi233/subagent-layer -a codex claude-code -g -y
+```
+
+For just one project, run this from its root instead.
+
+```sh
+npx -y skills@1.11.0 add JunWeiLi233/subagent-layer -a codex claude-code -y
+```
+
+These commands use the [Skills CLI](https://github.com/vercel-labs/skills) from npm to fetch the skill from GitHub. The final `-y` accepts the install prompts automatically. Back up local edits before reinstalling.
+
+If you prefer to keep the installer on your PATH, use these two commands.
+
+```sh
+npm install -g skills@1.11.0
+skills add JunWeiLi233/subagent-layer -a codex claude-code -g -y
+```
+
 ## Try it
 
-Open this repository in a fresh Codex or Claude Code session. Both project copies are included.
+Start a fresh Codex or Claude Code session in your project. If you cloned this repository to try the skill here, both project copies are already included.
 
 | Host | Send this message |
 | --- | --- |
@@ -21,7 +44,7 @@ When prompted, reply in the same conversation without repeating the command.
 
 A display name lasts for one run. The skill does not create persistent profiles. If a requested profile is missing, the main agent asks you to configure it or choose another.
 
-## Install in another project
+## Manual installation and other hosts
 
 Copy the entire [skill folder](skills/subagent-layer) to the appropriate destination. Start a fresh session in the target project.
 
